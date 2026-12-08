@@ -1,6 +1,6 @@
 <h1 align="center">Felipe R. Moreira</h1>
 
-<p align="center">Software Engineering Student | Aspiring Full Stack Developer</p>
+<p align="center">Software Engineering Student | Aspiring Full Stack Developer!</p>
 
 <p align="center">
   <a href="#">
@@ -26,7 +26,7 @@
 
 ## 🛠️ Stack
 
-_Currently, I have **basic-level knowledge** of the following technologies and tools. This section will be **updated** as I develop my skills and gain practical experience_
+_Currently, I have **basic-level knowledge** of the following technologies and tools. This section will be **updated** as I develop my skills and gain practical experience:_
 
 **Front-End**
 
